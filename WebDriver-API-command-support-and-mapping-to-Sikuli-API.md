@@ -67,6 +67,8 @@ Only the commands shown here are supported. Invoking any other command will retu
 * **WebElement.location** - returns x,y coordinates of element on desktop screen
 * **WebElement.size** - returns width & height of element
 * **WebElement.isDisplayed()** - returns indicator whether element exists or is displayed on screen
+* **WebElement.getText()** - gets text within the element. Experimental feature (using Sikuli Region.text()), may not work well. Check Sikuli discussion forum/bugs list to be sure.
+* **driver.getPageSource()** - gets text on the screen. Experimental feature (using Sikuli Region.text()), may not work well. Check Sikuli discussion forum/bugs list to be sure.
 
 Mouse operations supported via JSONWireProtocol methods and Actions API:
 
