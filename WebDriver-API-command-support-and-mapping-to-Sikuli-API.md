@@ -29,13 +29,13 @@ The config file looks like this (a typical INI/CFG file):
     3btn=/pathTo/calc_3_btn.png
     4tbn=\\server\shareName\pathTo\calc_4_btn.png
 
-The *Element Mapping* section header is required. Use whatever file path convention is applicable to your platform (Windows, Linux/Mac). By default, the config file used will be *element_image_map* under AutoPyDriverServer directory. The actual file used is configurable from command line at server startup as well as via Desired Capabilities when establishing a session with WebDriver client.
+The *Element Mapping* section header is required. Use whatever file path convention is applicable to your platform (Windows, Linux/Mac). By default, the config file used will be *element_image_map* under SikuliDriverServer directory. The actual file used is configurable from command line at server startup as well as via Desired Capabilities when establishing a session with WebDriver client.
 
 Example: driver.findElement(By.id("2btn")).click();
 
 **Find Element By Name**
 
-Name will be the filename of the PNG file used to define the element. Do not include path to the file, just filename. The absolute path is composed from the image folder path used by AutoPyDriverServer appended with the (file) name supplied by WebDriver client. The image folder path is configurable from command line at server startup as well as via Desired Capabilities when establishing a session with WebDriver client. By default, the image folder used will be the subfolder within AutoPyDriverServer directory.
+Name will be the filename of the PNG file used to define the element. Do not include path to the file, just filename. The absolute path is composed from the image folder path used by SikuliDriverServer appended with the (file) name supplied by WebDriver client. The image folder path is configurable from command line at server startup as well as via Desired Capabilities when establishing a session with WebDriver client. By default, the image folder used will be the subfolder within SikuliDriverServer directory.
 
 Example: driver.findElement(By.name("calc_2_btn.png")).click();
 
