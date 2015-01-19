@@ -56,7 +56,7 @@ I am however contemplating using one of the unused strategies to allow passing a
 
 Only the commands shown here are supported. Invoking any other command will return exception. These commands interface to the Sikuli API classes/modules.
 
-* **Setting implicit wait timeout**
+* **Setting implicit wait timeout** - as Sikuli deals with timeout in seconds, fractional millisecond values will be discarded. The server will take the given implicit wait timeout divided by 1000 and use the result, discarding the remainder. And if the value is less than 1000, no timeout is used by the server even though you specified one.
 
 * **Execute Script** - allows you to execute a Sikuli script file, for things you can't handle with just the WebDriver API mapping. Beware that this may block WebDriver execution until the script completes.
 
