@@ -58,7 +58,7 @@ Only the commands shown here are supported. Invoking any other command will retu
 
 * **Setting implicit wait timeout** - as Sikuli deals with timeout in seconds, fractional millisecond values will be discarded. The server will take the given implicit wait timeout divided by 1000 and use the result, discarding the remainder. And if the value is less than 1000, no timeout is used by the server even though you specified one.
 
-* **Execute Script** - allows you to execute a Sikuli script file, for things you can't handle with just the WebDriver API mapping. Beware that this may block WebDriver execution until the script completes.
+* **Execute Script** - allows you to execute a Sikuli script file, for things you can't handle with just the WebDriver API mapping. Beware that this may block WebDriver execution until the script completes. **NOTE:** the path to the Sikuli script file is associated to the host/machine/node that Sikuli(DriverServer) is run against, not the host/node/client that is executing the WebDriver client commands (to SikuliDriverServer). Making the wrong assumption will cause a failure executing script as it can't be found by Sikuli(DriverServer).
 
 * **Taking screenshot** - of entire dekstop, intended for single monitor desktop, unaccounted for multiple monitor screens.
 
